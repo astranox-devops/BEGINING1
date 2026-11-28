@@ -1,0 +1,135 @@
+.hero {
+  min-height: 100vh;
+  background: #080b12;
+  color: white;
+  padding: 30px 8%;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 32px;
+}
+
+.nav-links a {
+  color: #a5adbd;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.hero-content {
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.eyebrow {
+  color: #5599ff;
+  letter-spacing: 3px;
+  font-size: 12px;
+}
+
+.hero-content h1 {
+  font-size: clamp(40px, 6vw, 76px);
+  line-height: 1.1;
+  margin: 20px 0;
+}
+
+.description {
+  max-width: 550px;
+  color: #a5adbd;
+  line-height: 1.8;
+}
+
+.hero-content button {
+  margin-top: 25px;
+  padding: 14px 25px;
+  background: #3478f6;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.hero {
+  position: relative;
+  min-height: 100vh;
+  overflow: hidden;
+  background: #080b12;
+  color: white;
+  padding: 30px 8%;
+}
+
+.background {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.navbar,
+.hero-content {
+  position: relative;
+  z-index: 1;
+}
+/* Tablet and mobile */
+@media (max-width: 768px) {
+  .hero {
+    padding: 24px 6%;
+  }
+
+  .navbar {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .nav-links {
+    gap: 18px;
+    flex-wrap: wrap;
+  }
+
+  .hero-content {
+    min-height: 75vh;
+  }
+
+  .hero-content h1 {
+    font-size: clamp(36px, 9vw, 56px);
+  }
+
+  .description {
+    font-size: 14px;
+    max-width: 100%;
+  }
+}
+
+/* Small phones */
+@media (max-width: 420px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav-links {
+    gap: 16px;
+  }
+
+  .logo {
+    font-size: 21px;
+  }
+
+  .hero-content h1 {
+    font-size: 36px;
+  }
+}
