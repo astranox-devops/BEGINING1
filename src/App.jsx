@@ -30,7 +30,7 @@ function App() {
         <div className="logo">ASTRANOX-DEVOPS</div>
 
         <nav className="navbar">
-  <div className="logo">ASTRANOX</div>
+  <div className="logo"></div>
 
  <div
   onClickCapture={(e) => {
